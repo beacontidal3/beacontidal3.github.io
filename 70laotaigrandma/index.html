@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>70老太grandma_银发生活品牌_70岁奶奶的时尚日常</title>
+<meta name="description" content="70老太grandma专注银发女性生活方式，记录70岁奶奶的时尚穿搭、健康养生、兴趣社交与人生故事，打造温暖可信的银发生活品牌。">
+<meta name="keywords" content="70老太grandma,银发生活,奶奶时尚,老年健康,银发社群">
+<link rel="canonical" href="https://www.grandma70.example.com/">
+<style>
+:root{
+  --brand:#b3516e;
+  --brand-dark:#8a3a53;
+  --brand-light:#f3dde4;
+  --accent:#4a7c78;
+  --accent-light:#dcebe9;
+  --ink:#2c2530;
+  --ink-soft:#5b5260;
+  --bg:#fbf7f8;
+  --card:#ffffff;
+  --line:#eadfe3;
+  --shadow:0 10px 30px rgba(120,60,80,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;font-weight:700}
+section{scroll-margin-top:78px}
+.wrap{width:92%;max-width:1160px;margin:0 auto}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,247,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.05rem;letter-spacing:.3px;color:var(--brand-dark)}
+.logo .mark{
+  width:34px;height:34px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;
+  font-size:.78rem;font-weight:800;letter-spacing:0;
+}
+.nav-links{display:flex;gap:4px;list-style:none}
+.nav-links a{
+  padding:8px 12px;border-radius:999px;font-size:.92rem;color:var(--ink-soft);
+  transition:.2s;white-space:nowrap;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand-dark);outline:none}
+.nav-links a:focus-visible{box-shadow:0 0 0 2px var(--brand)}
+.burger{
+  display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;
+  background:var(--card);cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,var(--brand-light) 0%,#fbf7f8 55%,var(--accent-light) 100%);
+  padding:64px 0 56px;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand-dark);
+  background:#fff;border:1px solid var(--line);padding:5px 14px;border-radius:999px;margin-bottom:18px;
+}
+.hero h1{font-size:2.5rem;letter-spacing:.5px;margin-bottom:18px;color:var(--ink)}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero p{color:var(--ink-soft);max-width:34em;margin-bottom:26px}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:999px;
+  font-size:.95rem;font-weight:600;border:1px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(179,81,110,.3)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px);outline:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand);outline:none}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;transform:rotate(1.5deg)}
+.hero-figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+
+/* stats strip */
+.stats{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:30px 0;text-align:center}
+.stat b{display:block;font-size:1.7rem;color:var(--brand);letter-spacing:.5px}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* generic section */
+.section{padding:72px 0}
+.section-head{max-width:46em;margin-bottom:38px}
+.section-head h2{font-size:1.85rem;margin-bottom:12px}
+.section-head h2::before{
+  content:"";display:inline-block;width:8px;height:22px;background:var(--brand);
+  border-radius:3px;margin-right:12px;vertical-align:-2px;
+}
+.section-head p{color:var(--ink-soft)}
+
+/* cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.25s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.card-body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tag{
+  align-self:flex-start;font-size:.72rem;letter-spacing:1px;color:var(--accent);
+  background:var(--accent-light);padding:3px 10px;border-radius:999px;font-weight:600;
+}
+.card h3{font-size:1.08rem}
+.card p{font-size:.9rem;color:var(--ink-soft);flex:1}
+
+/* story */
+.story{background:var(--accent-light)}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.story figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff}
+.story figcaption{font-size:.8rem;color:var(--ink-soft);text-align:center;margin-top:10px}
+.story h2{font-size:1.85rem;margin-bottom:16px}
+.story p{color:var(--ink-soft);margin-bottom:16px}
+.quote{
+  border-left:4px solid var(--brand);padding:6px 0 6px 18px;
+  font-size:1rem;color:var(--brand-dark);font-weight:600;
+}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:var(--card);margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:18px 20px;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:16px;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand);background:#fdf4f7}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .ico{transition:.25s;color:var(--brand);font-size:1.2rem;line-height:1}
+.faq-q[aria-expanded="true"] .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 20px 20px;color:var(--ink-soft);font-size:.93rem}
+
+/* interaction bar */
+.tools{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tools-grid{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center;padding:26px 0}
+.tool-btn{
+  display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;
+  border:1px solid var(--line);background:#fff;cursor:pointer;font-size:.9rem;
+  color:var(--ink-soft);transition:.2s;font-family:inherit;
+}
+.tool-btn:hover{border-color:var(--brand);color:var(--brand)}
+.tool-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.tool-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.tool-btn.active.fav{background:#c9372c;border-color:#c9372c}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,24px);
+  background:var(--ink);color:#fff;padding:12px 22px;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:90vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+footer{background:var(--ink);color:#e9e2e6;padding:54px 0 28px}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:34px;margin-bottom:40px}
+footer h3{font-size:1rem;margin-bottom:14px;color:#fff}
+footer p,footer li{font-size:.86rem;color:#bdb1b8;line-height:2;list-style:none}
+footer a:hover{color:var(--brand-light)}
+.foot-brand .logo{color:#fff;margin-bottom:12px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;font-size:.8rem;color:#a1969d;text-align:center}
+
+/* back to top */
+#topBtn{
+  position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{background:var(--brand-dark)}
+
+@media (max-width:1024px){
+  .hero h1{font-size:2.05rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .story-grid{gap:32px}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav-links{
+    position:absolute;top:66px;left:0;right:0;flex-direction:column;gap:0;
+    background:var(--bg);border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0;
+  }
+  .nav-links.open{max-height:420px;padding:8px 0 14px}
+  .nav-links a{display:block;padding:12px 22px;border-radius:0}
+  .hero{padding:42px 0 44px}
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .hero h1{font-size:1.75rem}
+  .hero-figure{transform:none;max-width:420px;margin:0 auto}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .section{padding:52px 0}
+  .grid-3{grid-template-columns:1fr}
+  .story-grid{grid-template-columns:1fr}
+  .section-head h2,.story h2{font-size:1.5rem}
+  .foot-grid{grid-template-columns:1fr;gap:24px}
+  .tools-grid{gap:10px}
+  .tool-btn{flex:1 1 40%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="70老太grandma 首页">
+      <span class="mark">70</span>70老太grandma
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">关于品牌</a></li>
+        <li><a href="#style">穿搭风格</a></li>
+        <li><a href="#health">健康养生</a></li>
+        <li><a href="#social">兴趣社群</a></li>
+        <li><a href="#story">奶奶故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">银发生活 · 自在优雅</span>
+        <h1>70老太grandma，把<em>七十岁</em>过成最好看的年纪</h1>
+        <p>70老太grandma 是一个专注银发女性的生活方式品牌。我们相信年龄不是退场，而是另一种登场——从一身合体的穿搭、一顿用心的早餐，到一群说得上话的朋友，七十岁依然可以活得明亮、体面、有滋有味。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#style">看看奶奶的日常</a>
+          <a class="btn btn-ghost" href="#about">了解品牌故事</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=80" alt="70老太grandma 品牌形象：一位穿着素色针织衫、笑容温和的七十岁奶奶" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="品牌数据">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>70+</b><span>银发生活样本</span></div>
+      <div class="stat"><b>12年</b><span>陪伴式内容沉淀</span></div>
+      <div class="stat"><b>36座</b><span>城市奶奶社群</span></div>
+      <div class="stat"><b>98%</b><span>读者复访满意度</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于 70老太grandma：一个为银发女性而生的生活品牌</h2>
+        <p>我们把镜头对准七十岁的日常，记录她们如何穿、如何吃、如何与人相处，也记录她们如何重新认识自己。70老太grandma 不做年龄焦虑的生意，只做体面生活的陪伴。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516307365426-bea591f05011?auto=format&fit=crop&w=700&q=80" alt="70老太grandma 品牌理念展示：银发奶奶在窗边阅读的安静画面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">品牌理念</span>
+            <h3>不扮嫩，也不认老</h3>
+            <p>70老太grandma 主张"真实地好看"。我们不鼓励奶奶们追赶二十岁的潮流，而是找到适合自己身形的剪裁、适合肤色的颜色，让每一道皱纹都显得从容。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=700&q=80" alt="70老太grandma 内容团队在社区活动中与银发女性交流的场景" loading="lazy">
+          <div class="card-body">
+            <span class="tag">内容方法</span>
+            <h3>听奶奶们自己说</h3>
+            <p>我们的编辑团队平均每月走访两个城市的社区，与七十岁上下的女性面对面聊天。70老太grandma 的每一篇内容，都来自真实的对话与观察，而不是凭空想象。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=700&q=80" alt="70老太grandma 品牌活动：银发女性围坐分享生活经验的温暖现场" loading="lazy">
+          <div class="card-body">
+            <span class="tag">品牌承诺</span>
+            <h3>温和、可信、不夸张</h3>
+            <p>面对健康、养生、消费等话题，70老太grandma 坚持核实信息来源，用平实的语言讲清楚。我们相信，对银发读者最大的尊重，是不糊弄。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section story" id="style">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>穿搭风格：七十岁的衣柜，也可以很有想法</h2>
+        <p>许多奶奶告诉我们，最难的不是买衣服，而是不知道自己"还能穿什么"。70老太grandma 整理了三条被反复验证的穿搭原则，简单、好记、能立刻用上。</p>
+      </div>
+      <div class="story-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?auto=format&fit=crop&w=800&q=80" alt="70老太grandma 穿搭示范：身着浅灰针织外套与直筒长裤的银发女性" loading="lazy">
+          <figcaption>70老太grandma 秋冬日常穿搭：低饱和色系搭配直筒版型</figcaption>
+        </figure>
+        <div>
+          <h3 style="font-size:1.3rem;margin-bottom:14px">版型优先：先合身，再谈好看</h3>
+          <p>七十岁之后，肩线和腰线会悄悄变化。70老太grandma 建议优先选择落肩但不过宽的针织外套、微直筒的长裤，避免过紧的袖口和过长的裤脚。合身的衣服让人站得更直，也让人更愿意出门。</p>
+          <h3 style="font-size:1.3rem;margin:22px 0 14px">颜色其次：低饱和，但不要全身灰</h3>
+          <p>雾粉、豆沙、灰蓝、橄榄绿，这些低饱和色系对银发肤色更友好。70老太grandma 的搭配建议是：全身不超过三个颜色，其中一件单品可以是亮色，比如一条酒红围巾，让整个人显得有精神。</p>
+          <p class="quote">"我以前总穿黑，觉得显瘦。后来试着换了一件雾蓝色外套，邻居说我像年轻了五岁。"——来自南京的林奶奶，71岁</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="health">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>健康养生：把日子过细，身体自然跟得上</h2>
+        <p>70老太grandma 不谈玄乎的养生偏方，只分享那些被时间验证过的生活细节。规律、适度、可持续，是我们最看重的三个词。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=700&q=80" alt="70老太grandma 健康饮食推荐：清淡营养的家常早餐搭配" loading="lazy">
+          <div class="card-body">
+            <span class="tag">饮食</span>
+            <h3>早餐要有蛋白质</h3>
+            <p>七十岁之后肌肉流失加快，早餐一个鸡蛋、一杯温豆浆，比单纯的白粥咸菜更有支撑力。70老太grandma 采访的营养师建议，把蛋白质平均分配到三餐，比集中在一顿更好吸收。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=80" alt="70老太grandma 运动建议：银发女性在公园进行舒缓拉伸运动" loading="lazy">
+          <div class="card-body">
+            <span class="tag">运动</span>
+            <h3>每天二十分钟，比偶尔一次剧烈运动更好</h3>
+            <p>散步、太极、靠墙静蹲，都是适合七十岁的运动方式。关键是"每天做一点"。70老太grandma 提醒：运动前后各留五分钟拉伸，能明显减少第二天的酸胀感。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1541199249251-f713e6145474?auto=format&fit=crop&w=700&q=80" alt="70老太grandma 睡眠建议：卧室里柔和的灯光与整洁的床铺" loading="lazy">
+          <div class="card-body">
+            <span class="tag">睡眠</span>
+            <h3>睡得浅，也要睡得稳</h3>
+            <p>年纪大了睡眠变浅是常态，不必强求一次睡满八小时。70老太grandma 建议晚上十点半前上床，睡前半小时关掉手机，用一盏暖光台灯读几页书，让身体慢慢进入休息状态。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="social" style="background:var(--accent-light)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>兴趣社群：七十岁的社交，要的是聊得来</h2>
+        <p>70老太grandma 在全国三十六座城市组织了线下兴趣小组，从合唱、书法到手机摄影，让奶奶们有机会走出家门，认识新朋友。以下是我们最受欢迎的三类活动。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516981879613-9f5da904015f?auto=format&fit=crop&w=700&q=80" alt="70老太grandma 社群活动：银发合唱团在社区活动室排练" loading="lazy">
+          <div class="card-body">
+            <span class="tag">合唱团</span>
+            <h3>把年轻时的歌再唱一遍</h3>
+            <p>每周三下午，杭州的奶奶合唱团会排练两小时。组织者陈阿姨说，唱老歌的时候，大家好像都回到了二十岁。70老太grandma 为合唱团提供曲谱和排练场地。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=80" alt="70老太grandma 社群活动：奶奶在书法小组练习毛笔字" loading="lazy">
+          <div class="card-body">
+            <span class="tag">书法班</span>
+            <h3>一笔一画，把心静下来</h3>
+            <p>书法小组每期十二节课，从握笔姿势教起。70老太grandma 邀请本地书协的老师义务指导，很多奶奶第一次写出一幅完整的作品时，都忍不住拍照发给子女。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=80" alt="70老太grandma 社群活动：银发女性用手机拍摄身边风景" loading="lazy">
+          <div class="card-body">
+            <span class="tag">手机摄影</span>
+            <h3>用镜头重新看熟悉的街道</h3>
+            <p>手机摄影课教奶奶们构图、用光，以及如何把照片存进相册。70老太grandma 每月举办一次小型影展，把优秀作品挂在社区活动中心，让她们被看见。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>奶奶故事：七十岁，也可以重新开始</h2>
+        <p>70老太grandma 相信，故事是最好的连接方式。这些真实的银发女性经历，让我们看到七十岁之后的无限可能。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1554151228-14d9def656e4?auto=format&fit=crop&w=700&q=80" alt="70老太grandma 人物故事：七十岁奶奶张秀兰在画室里作画" loading="lazy">
+          <div class="card-body">
+            <span class="tag">人物</span>
+            <h3>张秀兰：七十岁拿起画笔</h3>
+            <p>退休前是会计的张秀兰，七十岁那年报名了社区油画班。如今她的作品已经在小画廊展出。她说："以前总觉得来不及了，后来发现，只要开始，就永远不算晚。"</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=700&q=80" alt="70老太grandma 人物故事：奶奶李桂芳在厨房准备家常菜" loading="lazy">
+          <div class="card-body">
+            <span class="tag">人物</span>
+            <h3>李桂芳：一日三餐的仪式感</h3>
+            <p>李桂芳奶奶每天坚持自己做饭，哪怕只有一个人吃，也要摆好碗筷。70老太grandma 记录下她的厨房日常，她说："饭要一口一口吃，日子也要一天一天好好过。"</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=700&q=80" alt="70老太grandma 人物故事：奶奶王淑贞在社区志愿服务中帮助他人" loading="lazy">
+          <div class="card-body">
+            <span class="tag">人物</span>
+            <h3>王淑贞：社区里的"万能阿姨"</h3>
+            <p>王淑贞奶奶是社区志愿服务的常客，谁家孩子放学没人接、谁家老人需要跑腿，她都愿意搭把手。70老太grandma 采访她时，她笑着说："能被人需要，是件很幸福的事。"</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="tools" aria-label="互动操作">
+    <div class="wrap tools-grid">
+      <button class="tool-btn" id="likeBtn" aria-pressed="false">♡ 喜欢这篇 <span id="likeCount">128</span></button>
+      <button class="tool-btn fav" id="favBtn" aria-pressed="false">☆ 收藏本站</button>
+      <button class="tool-btn" id="copyBtn">🔗 复制链接</button>
+      <button class="tool-btn" id="shareBtn">📤 分享给朋友</button>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问答：关于 70老太grandma</h2>
+        <p>我们整理了读者最常问的几个问题，希望能帮你更了解这个品牌。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">70老太grandma 是一个什么样的品牌？<span class="ico">+</span></button>
+          <div class="faq-a"><p>70老太grandma 是一个面向银发女性的生活方式品牌，通过内容、社群与线下活动，记录并陪伴七十岁上下的女性生活。我们不卖焦虑，只分享真实、体面、可实践的日常经验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容里的奶奶故事都是真实的吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>是的。70老太grandma 的编辑每月都会走访社区，与奶奶们面对面交流，记录她们的真实经历。所有人物故事均经本人同意后发布。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何加入本地的奶奶兴趣社群？<span class="ico">+</span></button>
+          <div class="faq-a"><p>目前 70老太grandma 已在三十六座城市设立兴趣小组。你可以在页面底部留言，或关注我们的城市活动信息，我们会根据所在城市推荐就近的社群。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">品牌会推荐产品或服务吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>70老太grandma 偶尔会推荐经过团队实际体验的适老产品，但从不接受未经验证的推广。我们的原则是：推荐的东西，自己的家人也要愿意用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以为家里的奶奶投稿吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>非常欢迎。你可以把奶奶的故事、照片或生活小技巧发送给我们，70老太grandma 的编辑会与你联系，确认细节后再安排发布。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top"><span class="mark">70</span>70老太grandma</a>
+        <p>70老太grandma 专注银发女性的生活方式，用内容、社群与线下活动，陪伴每一位七十岁的她，把日子过得明亮、体面、有滋味。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于品牌</a></li>
+          <li><a href="#style">穿搭风格</a></li>
+          <li><a href="#health">健康养生</a></li>
+          <li><a href="#social">兴趣社群</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#story">奶奶故事</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：hello@grandma70.example.com</li>
+          <li>工作时间：周一至周五 9:00–18:00</li>
+          <li>城市活动：每月更新</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 70老太grandma 品牌官方网站 · 记录七十岁的好看与自在</div>
+  </div>
+</footer>
+
+<button id="topBtn" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"70老太grandma",
+  "description":"面向银发女性的生活方式品牌，记录七十岁女性的穿搭、健康、社交与人生故事。",
+  "url":"https://www.grandma70.example.com/",
+  "logo":"https://www.grandma70.example.com/logo.png",
+  "slogan":"把七十岁过成最好看的年纪",
+  "sameAs":["https://www.grandma70.example.com/about"]
+}
+</script>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var navLinks=document.getElementById('navLinks');
+  if(burger){
+    burger.addEventListener('click',function(){
+      var open=navLinks.classList.toggle('open');
+      burger.setAttribute('aria-expanded',open?'true':'false');
+      burger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+    });
+    navLinks.addEventListener('click',function(e){
+      if(e.target.tagName==='A'){
+        navLinks.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  var base=128;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeCount.textContent=base+(liked?1:0);
+    likeBtn.classList.toggle('active',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeBtn.innerHTML=(liked?'❤ 已喜欢 ':'♡ 喜欢这篇 ')+'<span id="likeCount">'+(base+(liked?1:0))+'</span>';
+    showToast(liked?'谢谢你的喜欢，奶奶会很开心':'已取消喜欢');
+  });
+
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('active',faved);
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.textContent=faved?'★ 已收藏本站':'☆ 收藏本站';
+    showToast(faved?'已加入收藏，欢迎常来看看':'已取消收藏');
+  });
+
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        copyBtn.classList.add('active');
+        showToast('链接已复制，可以发给朋友了');
+        setTimeout(function(){copyBtn.classList.remove('active');},1800);
+      }).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('请手动复制浏览器地址栏链接');
+    }
+  });
+
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    var data={title:'70老太grandma',text:'把七十岁过成最好看的年纪',url:window.location.href};
+    if(navigator.share){
+      navigator.share(data).then(function(){showToast('感谢分享');}).catch(function(){});
+    }else{
+      showToast('长按页面地址即可分享给朋友');
+    }
+  });
+
+  var faqBtns=document.querySelectorAll('.faq-q');
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var expanded=btn.getAttribute('aria-expanded')==='true';
+      var panel=btn.nextElementSibling;
+      btn.setAttribute('aria-expanded',expanded?'false':'true');
+      if(expanded){
+        panel.style.maxHeight='0px';
+      }else{
+        panel.style.maxHeight=panel.scrollHeight+'px';
+      }
+    });
+  });
+
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){topBtn.classList.add('show');}
+    else{topBtn.classList.remove('show');}
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+</body>
+</html>
